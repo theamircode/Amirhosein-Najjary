@@ -1,13 +1,13 @@
 <div align="center">
 
 # سلام، من امیرحسین نجاری هستم 👋
-### ⚡ Full-Stack Web Developer (PHP/Laravel & React)
+### ⚡ توسعه‌دهنده وب (PHP & Laravel | WordPress Specialist)
 
-> توسعه‌دهنده وب با تجربه طراحی سیستم‌های تحت وب، برنامه‌های تعاملی React، هوش مصنوعی Gemini و پایگاه داده.
+> طراح و توسعه‌دهنده وب با تمرکز بر ساخت سیستم‌های مدیریتی سفارشی، نرم‌افزار بیمارستانی، پلتفرم‌های رزرو و فروشگاه‌های اینترنتی قدرتمند.
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:amirhoseinnajari1381@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/amirhosein-najari)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/AmirhoseinNajari)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amirhoseinnajari1381@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amirhosein-najari)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/theamircode)
 
 📍 تهران، یافت‌آباد | 🎓 کارشناسی مهندسی کامپیوتر (معدل ۱۶٫۱۹)
 
@@ -29,17 +29,15 @@
 
 <div align="center">
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Gemini AI API](https://img.shields.io/badge/Gemini%20AI%20API-4285F4?style=flat&logo=google&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Gemini AI API](https://img.shields.io/badge/Gemini%20AI%20API-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 </div>
 
@@ -67,13 +65,13 @@
 ## 📊 آمار گیتهاب (GitHub Stats)
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AmirhoseinNajari&show_icons=true&theme=radial&hide_border=true" alt="Amirhosein GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=theamircode&show_icons=true&theme=radial&hide_border=true" alt="Amirhosein GitHub Stats" />
 
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirhoseinNajari&layout=compact&theme=radial&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=theamircode&layout=compact&theme=radial&hide_border=true" alt="Top Languages" />
 
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmirhoseinNajari&theme=radial&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=theamircode&theme=radial&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
