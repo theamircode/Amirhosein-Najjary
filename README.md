@@ -80,5 +80,4 @@
 
 - ✉️ **ایمیل:** [amirhoseinnajari1381@gmail.com](mailto:amirhoseinnajari1381@gmail.com)
 - 📞 **تلفن:** [09966699721](tel:09966699721)
-- 💼 **لینکدین:** [Amirhosein Najari](https://linkedin.com/in/amirhosein-najari)
 - 📍 **محل سکونت:** تهران، یافت‌آباد
